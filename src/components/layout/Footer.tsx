@@ -145,7 +145,7 @@ export const Footer: React.FC = () => {
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                 {/* Facebook */}
                 <a
-                  href="https://www.facebook.com"
+                  href="https://facebook.com/profile.php?id=61595093783646&sk=directory_intro"
                   target="_blank"
                   rel="noopener noreferrer"
                   title="Follow BIS Parakh on Facebook"
@@ -170,7 +170,7 @@ export const Footer: React.FC = () => {
 
                 {/* Instagram */}
                 <a
-                  href="https://www.instagram.com"
+                  href="https://instagram.com/parakh_aurions/"
                   target="_blank"
                   rel="noopener noreferrer"
                   title="Follow BIS Parakh on Instagram"
@@ -207,7 +207,7 @@ export const Footer: React.FC = () => {
 
                 {/* X (formerly Twitter) */}
                 <a
-                  href="https://twitter.com"
+                  href="https://x.com/parakh_aurions"
                   target="_blank"
                   rel="noopener noreferrer"
                   title="Follow BIS Parakh on X"
